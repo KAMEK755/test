@@ -1,0 +1,8 @@
+﻿  Trwa skanowanie źródeł pod kątem zależności modułów...
+  Driver.h
+C:\Users\kamia\Desktop\Nora Solutions\cs2\NoraWare v2\Delta-Cs2\Main\Driver.h(6,19): fatal  error C1083: Nie mo┐na otworzyŠ pliku do│╣cz: 'Utils/Console.hpp': No such file or directory
+C:\Users\kamia\Desktop\Nora Solutions\cs2\NoraWare v2\Delta-Cs2\Main\Driver.h(6,19): error C1083: Nie można otworzyć pliku dołącz: 'Utils/Console.hpp': No such file or directory
+C:\Program Files\Microsoft Visual Studio\18\Insiders\MSBuild\Microsoft\VC\v180\Microsoft.CppCommon.targets(533,5): warning MSB8074: Nie można odczytać pliku zależności modułu C:\Users\kamia\Desktop\Nora Solutions\cs2\NoraWare v2\intermediates\Driver.h.module.json: Oczekiwany element „root” z przestrzeni nazw „”.. Napotkano „None” o nazwie „”, przestrzeń nazw „”.  Kolejność kompilowania może być niepoprawna.
+  Trwa kompilowanie…
+  Driver.h
+C:\Users\kamia\Desktop\Nora Solutions\cs2\NoraWare v2\Delta-Cs2\Main\Driver.h(6,1): error C1083: Nie można otworzyć pliku dołącz: 'Utils/Console.hpp': No such file or directory
